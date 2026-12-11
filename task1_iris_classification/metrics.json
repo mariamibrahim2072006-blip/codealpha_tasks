@@ -1,0 +1,48 @@
+{
+  "model": "Support vector machine",
+  "random_state": 42,
+  "train_rows": 120,
+  "test_rows": 30,
+  "test_accuracy": 0.9667,
+  "test_precision_macro": 0.9697,
+  "test_recall_macro": 0.9667,
+  "test_f1_macro": 0.9666,
+  "test_errors": 1,
+  "cv_table": [
+    {
+      "model": "Support vector machine",
+      "cv_accuracy_mean": 0.9667,
+      "cv_accuracy_std": 0.0167,
+      "cv_f1_macro_mean": 0.9665,
+      "cv_f1_macro_std": 0.0167
+    },
+    {
+      "model": "Logistic regression",
+      "cv_accuracy_mean": 0.9583,
+      "cv_accuracy_std": 0.0264,
+      "cv_f1_macro_mean": 0.958,
+      "cv_f1_macro_std": 0.0268
+    },
+    {
+      "model": "K-nearest neighbours",
+      "cv_accuracy_mean": 0.9583,
+      "cv_accuracy_std": 0.0264,
+      "cv_f1_macro_mean": 0.958,
+      "cv_f1_macro_std": 0.0268
+    },
+    {
+      "model": "Decision tree",
+      "cv_accuracy_mean": 0.95,
+      "cv_accuracy_std": 0.0167,
+      "cv_f1_macro_mean": 0.9496,
+      "cv_f1_macro_std": 0.0171
+    },
+    {
+      "model": "Random forest",
+      "cv_accuracy_mean": 0.95,
+      "cv_accuracy_std": 0.0312,
+      "cv_f1_macro_mean": 0.9494,
+      "cv_f1_macro_std": 0.0317
+    }
+  ]
+}
